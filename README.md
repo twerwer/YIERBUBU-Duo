@@ -1,8 +1,8 @@
 <div align="center">
   <img src="src-tauri/icons/icon.png" alt="YIERBUBU 图标" width="80" />
-  <h1>YIERBUBU · 双人陪伴版</h1>
+  <h1>YIERBUBU-Duo · 双人陪伴版</h1>
   <p><strong>两台电脑，各忙各的，也能一起待一会儿。</strong></p>
-  <p><a href="https://github.com/twerwer/YIERBUBU/releases/tag/v0.3.1"><strong>下载 Windows 0.3.1</strong></a> · <a href="http://101.201.237.12:9000/duo.html">打开网页双人房间</a> · <a href="server/README.md">部署配对服务</a></p>
+  <p><a href="https://github.com/twerwer/YIERBUBU-Duo/releases/tag/v0.3.1"><strong>下载 Windows 0.3.1</strong></a> · <a href="http://101.201.237.12:9000/duo.html">打开网页双人房间</a> · <a href="server/README.md">部署配对服务</a></p>
   <sub>由 twerwer 维护的非官方社区分支，基于 <a href="https://github.com/RedIce007/YIERBUBU">RedIce007/YIERBUBU</a> 开发。代码采用 MIT 许可证。</sub>
 </div>
 
@@ -33,9 +33,9 @@
 | 版本 | 入口 |
 | --- | --- |
 | 网页版 | [在线双人房间](http://101.201.237.12:9000/duo.html)，无需安装，可体验配对、聊天、提醒、猜拳和台球。 |
-| Windows x64 | [0.3.1 安装包](http://101.201.237.12:9000/updates/YIERBUBU_0.3.1_x64-setup.exe) · [GitHub Release 与校验文件](https://github.com/twerwer/YIERBUBU/releases/tag/v0.3.1)。 |
+| Windows x64 | [0.3.1 安装包](http://101.201.237.12:9000/updates/YIERBUBU_0.3.1_x64-setup.exe) · [GitHub Release 与校验文件](https://github.com/twerwer/YIERBUBU-Duo/releases/tag/v0.3.1)。 |
 | macOS | [0.2.9 通用 DMG](http://101.201.237.12:9000/updates/YIERBUBU_0.2.9_universal.dmg) · [0.2.9 免安装包](http://101.201.237.12:9000/updates/YIERBUBU_0.2.9_universal.app.tar.gz)。支持 Intel 和 Apple 芯片，未做 Apple 公证。0.3.1 尚无预编译 Mac 包，可[从源码构建](docs/release-guide.md)。 |
-| 离线小剧场 | [下载演示 HTML](https://github.com/twerwer/YIERBUBU/releases/download/v0.3.1/YIERBUBU-scenes.html)，浏览器打开即可，不用配对。 |
+| 离线小剧场 | [下载演示 HTML](https://github.com/twerwer/YIERBUBU-Duo/releases/download/v0.3.1/YIERBUBU-scenes.html)，浏览器打开即可，不用配对。 |
 
 联机时，两台设备连接同一个服务。一方创建房间，把 9 位邀请码私发给伙伴，房主确认后建立配对；以后上线可恢复，不用反复输入邀请码。桌面端在「双人房间 → 连接设置」填写服务地址。双人小剧场、共同活动等新功能需要客户端与服务端都支持。
 
@@ -56,7 +56,7 @@
 
 - 桌面端：Tauri 2、Rust、TypeScript、Canvas 2D。配对服务：Node.js、WebSocket。
 - 本地开发运行 `npm ci` 后执行 `npm run dev`；回归检查用 `npm test`，只检查联机服务用 `npm run test:pair`。
-- [发布说明](docs/release-notes.md) · [反馈与建议](https://github.com/twerwer/YIERBUBU/issues)
+- [发布说明](docs/release-notes.md) · [反馈与建议](https://github.com/twerwer/YIERBUBU-Duo/issues)
 
 ## 致谢与许可证
 

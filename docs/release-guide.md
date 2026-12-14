@@ -1,11 +1,11 @@
 # 双人陪伴版发布指南
 
-本分支的发布仓库为 [twerwer/YIERBUBU](https://github.com/twerwer/YIERBUBU)。上游版本、标签和更新源由原作者独立维护。
+本分支的发布仓库为 [twerwer/YIERBUBU-Duo](https://github.com/twerwer/YIERBUBU-Duo)。上游版本、标签和更新源由原作者独立维护。
 
 1. 同步修改 `package.json`、`package-lock.json`、`src-tauri/Cargo.toml`、`src-tauri/Cargo.lock` 和 `src-tauri/tauri.conf.json` 的应用版本，更新 [发布说明](release-notes.md)。
 2. 在干净的检出目录执行 `npm ci`、`npm test`、`npm run build` 和 `npm run demo:scenes`。检查生成的 HTML 可以离线播放并交换发起方。用 `npm run tauri:build` 构建当前平台的安装包。
 3. 检查 `git remote -v` 和待提交文件。不要提交配对数据、私钥、运维日志、个人配置或本地安装包。提交源码并在该提交上创建对应的 `vX.Y.Z` 标签，推送到本分支的 GitHub 仓库。
-4. 查看 [GitHub Actions](https://github.com/twerwer/YIERBUBU/actions)。[桌面发布流程](../.github/workflows/release.yml) 发布离线演示、Windows 和 macOS 安装包。[Ubuntu 流程](../.github/workflows/linux.yml) 会在安装验证后附加 Debian 包。对照版本、架构和 SHA256 文件检查发布页附件。
+4. 查看 [GitHub Actions](https://github.com/twerwer/YIERBUBU-Duo/actions)。[桌面发布流程](../.github/workflows/release.yml) 发布离线演示、Windows 和 macOS 安装包。[Ubuntu 流程](../.github/workflows/linux.yml) 会在安装验证后附加 Debian 包。对照版本、架构和 SHA256 文件检查发布页附件。
 5. GitHub 发布与配对服务部署互相独立。若协议有变更，按 [服务端说明](../server/README.md) 单独安排部署。
 
 ## 应用内更新
